@@ -287,3 +287,5 @@ The current version closes both weaknesses: adjacent-edge behavior is now checke
 Repository maintained by **Grisha Pochuev**.
 
 Independent checks, alternative implementations, bug reports, and mathematical criticism are welcome through GitHub issues.
+
+Subscribe to my Telegram blog, where I write about psychology and much more: https://t.me/let_people_dance
